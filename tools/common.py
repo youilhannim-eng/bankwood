@@ -66,7 +66,7 @@ def footer():
 </footer>
 <div class="mcall"><a href="tel:010-2109-7717">📞 사전 상담하기</a><a href="/#location">오시는 길</a></div>'''
 
-def head(title,desc,path,og_title=None,extra_ld=None,kw=""):
+def head(title,desc,path,og_title=None,extra_ld=None,kw="",extra_meta=""):
     url=SITE+path
     ld=json.dumps({"@context":"https://schema.org","@graph":extra_ld or []},ensure_ascii=False,indent=1)
     return f'''<!DOCTYPE html>
@@ -90,7 +90,16 @@ def head(title,desc,path,og_title=None,extra_ld=None,kw=""):
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="{SITE}/assets/og-image-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="가곡리 600년 은행나무와 은행나무요양원">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{og_title or title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{SITE}/assets/og-image-v2.jpg">
+<meta name="author" content="은행나무요양원">
+<link rel="alternate" type="application/rss+xml" title="은행나무요양원 인사이트" href="{SITE}/rss.xml">
+{extra_meta}
 <meta name="theme-color" content="#F5B800">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">

@@ -65,4 +65,49 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Bravebot
+Allow: /
+
+User-agent: PhindBot
+Allow: /
+
+User-agent: Kagibot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Timpibot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
 Sitemap: https://bankwood.co.kr/sitemap.xml

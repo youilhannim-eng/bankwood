@@ -1,210 +1,210 @@
 {
 "/": {
-"d": "2026-11-28",
-"h": "a7fef2f34d18"
+"d": "2026-11-29",
+"h": "60e6a1fcadfb"
 },
 "/build/": {
-"d": "2026-11-17",
-"h": "8ed2708a1396"
+"d": "2026-11-29",
+"h": "492de589deb9"
 },
 "/guide/": {
-"d": "2026-11-17",
-"h": "4e583f30b14b"
+"d": "2026-11-29",
+"h": "73ef45f655f3"
 },
 "/guide/admission/": {
-"d": "2026-11-17",
-"h": "0d6a9bffc4e4"
+"d": "2026-11-29",
+"h": "b2cefd196b23"
 },
 "/guide/care-worker/": {
-"d": "2026-11-17",
-"h": "4e4adee0c05e"
+"d": "2026-11-29",
+"h": "49e867389498"
 },
 "/guide/choose/": {
-"d": "2026-11-17",
-"h": "ec1e39993f6c"
+"d": "2026-11-29",
+"h": "4c5df6e12d8c"
 },
 "/guide/cognitive-support-grade/": {
-"d": "2026-11-17",
-"h": "f500fe3338e0"
+"d": "2026-11-29",
+"h": "261534adb937"
 },
 "/guide/cost/": {
-"d": "2026-11-17",
-"h": "044aacc85dd3"
+"d": "2026-11-29",
+"h": "f9fab1f2930b"
 },
 "/guide/dementia/": {
-"d": "2026-11-17",
-"h": "e0dcb7f511ca"
+"d": "2026-11-29",
+"h": "cd9223e6d290"
 },
 "/guide/facility-rating/": {
-"d": "2026-11-17",
-"h": "7b4d422970d1"
+"d": "2026-11-29",
+"h": "685e3bc7b84f"
 },
 "/guide/gangdong-songpa/": {
-"d": "2026-11-17",
-"h": "9a51b4040062"
+"d": "2026-11-29",
+"h": "777595c3567b"
 },
 "/guide/grade-compare/": {
-"d": "2026-11-17",
-"h": "4abeb461b74f"
+"d": "2026-11-29",
+"h": "5bb045297e7f"
 },
 "/guide/grade/": {
-"d": "2026-11-17",
-"h": "1b91bcb84e26"
+"d": "2026-11-29",
+"h": "72a8c7e59ac1"
 },
 "/guide/home-care/": {
-"d": "2026-11-17",
-"h": "4f4491a5daa3"
+"d": "2026-11-29",
+"h": "bcefcfb3fa9c"
 },
 "/guide/ltc-insurance/": {
-"d": "2026-11-17",
-"h": "10b69cab51dd"
+"d": "2026-11-29",
+"h": "68e1b898a0ed"
 },
 "/guide/namyangju-areas/": {
-"d": "2026-11-17",
-"h": "c59395b473e4"
+"d": "2026-11-29",
+"h": "a8372d7db665"
 },
 "/guide/namyangju/": {
-"d": "2026-11-17",
-"h": "c4f4b04285ae"
+"d": "2026-11-29",
+"h": "28fd6fa06335"
 },
 "/guide/near-seoul/": {
-"d": "2026-11-17",
-"h": "bdca9f390799"
+"d": "2026-11-29",
+"h": "7265991c24d9"
 },
 "/guide/nowon-jungnang/": {
-"d": "2026-11-17",
-"h": "d3353e3dc2cd"
+"d": "2026-11-29",
+"h": "1a115644b4e7"
 },
 "/guide/open-nursing-home/": {
-"d": "2026-11-17",
-"h": "27f9954fcca4"
+"d": "2026-11-29",
+"h": "0d094977ec42"
 },
 "/guide/seoul-nursing-home/": {
-"d": "2026-11-17",
-"h": "4b1a870da842"
+"d": "2026-11-29",
+"h": "4f0e4abb4267"
 },
 "/guide/silvertown/": {
-"d": "2026-11-17",
-"h": "7b0fc642152c"
+"d": "2026-11-29",
+"h": "2a426bd51c56"
 },
 "/guide/vs-hospital/": {
-"d": "2026-11-17",
-"h": "820933dbc9e4"
+"d": "2026-11-29",
+"h": "3096c20602e0"
 },
 "/insight/": {
 "d": "2026-11-29",
-"h": "fc8b20b6b322"
+"h": "11bb52fdb968"
 },
 "/insight/before-admission-family-talk/": {
-"d": "2026-11-13",
-"h": "0f2f782718ac"
+"d": "2026-11-29",
+"h": "5541c1f6e58c"
 },
 "/insight/care-worker-training-what-changed/": {
-"d": "2026-11-19",
-"h": "569203ba97b3"
+"d": "2026-11-29",
+"h": "3ebaccb4d2d2"
 },
 "/insight/day-care-center-daily-routine-cost/": {
-"d": "2026-11-25",
-"h": "390f43bb62b6"
+"d": "2026-11-29",
+"h": "2dfa29b79c9b"
 },
 "/insight/dementia-center-three-step-checkup/": {
-"d": "2026-11-17",
-"h": "6d9a81f5273c"
+"d": "2026-11-29",
+"h": "4cbca32b4daa"
 },
 "/insight/dementia-grade-assessment-prep/": {
-"d": "2026-11-25",
-"h": "c6cba044f651"
+"d": "2026-11-29",
+"h": "20b1b0fdd0d0"
 },
 "/insight/dementia-unit-requirements/": {
-"d": "2026-11-19",
-"h": "c2ed78eb183c"
+"d": "2026-11-29",
+"h": "080fdcdd482c"
 },
 "/insight/elderly-nursing-home-legal-name-standards/": {
-"d": "2026-11-23",
-"h": "b6af7063b68c"
+"d": "2026-11-29",
+"h": "dce93d809cc6"
 },
 "/insight/gagok-ginkgo-protected-tree/": {
-"d": "2026-11-18",
-"h": "fad5d6f84e29"
+"d": "2026-11-29",
+"h": "3d9dbdb83c5a"
 },
 "/insight/gangdong-gu-care-programs-nursing-home/": {
-"d": "2026-11-27",
-"h": "06de8da80fae"
+"d": "2026-11-29",
+"h": "a121d8f0b91d"
 },
 "/insight/grade3-5-facility-admission-conditions/": {
-"d": "2026-11-26",
-"h": "a1b4196b1123"
+"d": "2026-11-29",
+"h": "6ebb068cf164"
 },
 "/insight/home-visit-care-what-and-cost/": {
-"d": "2026-11-24",
-"h": "a387a7ac999b"
+"d": "2026-11-29",
+"h": "52f170042182"
 },
 "/insight/hospital-to-nursing-home-when-to-move/": {
-"d": "2026-11-24",
-"h": "3da3dea2edeb"
+"d": "2026-11-29",
+"h": "6f72872eae3d"
 },
 "/insight/long-term-care-2027-changes/": {
-"d": "2026-11-22",
-"h": "537c9a7a0452"
+"d": "2026-11-29",
+"h": "2f819252f63f"
 },
 "/insight/long-term-care-facility-rating-check/": {
-"d": "2026-11-19",
-"h": "fb47bc1cca9d"
+"d": "2026-11-29",
+"h": "0315e50e11b4"
 },
 "/insight/ltc-application-30-days-timeline/": {
 "d": "2026-11-29",
-"h": "667d4eb93e3e"
+"h": "db9532988484"
 },
 "/insight/ltc-four-kinds-of-application/": {
-"d": "2026-11-23",
-"h": "2554602554ce"
+"d": "2026-11-29",
+"h": "99b80512ec0f"
 },
 "/insight/ltc-grade-apply-by-family/": {
-"d": "2026-11-22",
-"h": "5f9df8481f8d"
+"d": "2026-11-29",
+"h": "363cd20c265d"
 },
 "/insight/ltc-grade-validity-renewal/": {
-"d": "2026-11-17",
-"h": "e81736efe531"
+"d": "2026-11-29",
+"h": "42d8db3c1349"
 },
 "/insight/ltc-grade4-monthly-plan/": {
-"d": "2026-11-28",
-"h": "0bff57805253"
+"d": "2026-11-29",
+"h": "915169abb2dc"
 },
 "/insight/ltc-score-how-calculated/": {
-"d": "2026-11-13",
-"h": "7cdb57d34481"
+"d": "2026-11-29",
+"h": "747404391885"
 },
 "/insight/namyangju-nursing-home-local-windows/": {
-"d": "2026-11-27",
-"h": "be316fc08092"
+"d": "2026-11-29",
+"h": "04045ef9eec7"
 },
 "/insight/not-graded-check-cognitive-support/": {
-"d": "2026-11-19",
-"h": "cc02d6cad19a"
+"d": "2026-11-29",
+"h": "87ca1261f7a4"
 },
 "/insight/nursing-facility-first-month-documents/": {
-"d": "2026-11-28",
-"h": "3139e533d8f3"
+"d": "2026-11-29",
+"h": "e48e17b60ffb"
 },
 "/insight/nursing-hospital-caregiver-cost-insurance/": {
-"d": "2026-11-20",
-"h": "b90f99801816"
+"d": "2026-11-29",
+"h": "df41b84ce777"
 },
 "/insight/seoul-good-care-certified-nursing-home/": {
-"d": "2026-11-26",
-"h": "d5da1471487f"
+"d": "2026-11-29",
+"h": "6fb978a673a9"
 },
 "/insight/short-term-respite-care/": {
-"d": "2026-11-17",
-"h": "e7a885fca6e8"
+"d": "2026-11-29",
+"h": "bbab700a83ec"
 },
 "/insight/silver-town-health-decline-stay/": {
-"d": "2026-11-21",
-"h": "68319cfc125c"
+"d": "2026-11-29",
+"h": "7ceb67c318c4"
 },
 "/insight/who-pays-long-term-care/": {
-"d": "2026-11-17",
-"h": "b2cb612f011d"
+"d": "2026-11-29",
+"h": "50f5820658fe"
 }
 }

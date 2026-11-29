@@ -33,13 +33,16 @@ def bc_ld(items):
     return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":SITE+u} for i,(n,u) in enumerate(items)]}
 def faq_ld(faqs):
     return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}
-def art_ld(title,desc,path,date,mod,section=None,keywords=None,words=None):
+def art_ld(title,desc,path,date,mod,section=None,keywords=None,words=None,cites=None):
     d={"@type":"Article","headline":title,"description":desc,"datePublished":date,"dateModified":mod,"inLanguage":"ko-KR",
      "author":{"@id":SITE+"/#org"},"publisher":ORG,"about":{"@id":SITE+"/#org"},
      "mainEntityOfPage":SITE+path,"image":SITE+"/assets/og-image-v2.jpg"}
     if section: d["articleSection"]=section
     if keywords: d["keywords"]=", ".join(keywords)
     if words: d["wordCount"]=words
+    d["isPartOf"]={"@id":SITE+"/#site"}
+    d["speakable"]={"@type":"SpeakableSpecification","cssSelector":["h1",".tldr"]}
+    if cites: d["citation"]=[{"@type":"CreativeWork","name":t,"url":u} for t,u in cites]
     return d
 def faq_html(faqs):
     return '<h2 id="faq">자주 묻는 질문</h2><div class="faq" style="padding:0">'+"".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faqs)+'</div>'
@@ -61,7 +64,7 @@ def render_guide(slug,p):
         srcs='<div class="srcs"><b>출처</b><ul>'+"".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(t)}</a></li>' for t,u in p["srcs"])+'</ul>'+(f'<p>{esc(p["note"])}</p>' if p.get("note") else "")+'</div>'
     elif p.get("note"): srcs=f'<div class="srcs"><p>{esc(p["note"])}</p></div>'
     secs="".join(f'<h2 id="{i}">{t}</h2>{b}' for i,t,b in p["secs"])
-    ld=[art_ld(p["h1"],p["desc"],path,"2026-11-13",TODAY),bc_ld(bc),faq_ld(p["faqs"])]
+    ld=[art_ld(p["h1"],p["desc"],path,"2026-11-13",TODAY,cites=p.get("srcs")),bc_ld(bc),faq_ld(p["faqs"])]
     h=head(p["title"],esc(p["desc"]),path,extra_ld=ld,kw=p["kw"])
     rel=[(gtitle(s),gsub(s),f"/guide/{s}/") for s in p["rel"]]
     mine=[d for d in POSTS if d.get("guide")==slug][:6]
@@ -165,12 +168,12 @@ def render_post(d,posts):
     if has_g: rel.append((gtitle(d["guide"]),"이용 가이드 · "+gsub(d["guide"]),f"/guide/{d['guide']}/"))
     rel+= [(gtitle(s),gsub(s),f"/guide/{s}/") for s in ("cost","grade","choose")][:max(0,3-len(rel))]
     faqs=[(f["q"],f["a"]) for f in d["faq"]]
-    ld=[art_ld(d["title"],d["description"],path,d["date"],d.get("modified",d["date"]),d["category"],d.get("keywords"),len(re.sub(r"\s","",strip(d["body"])))),bc_ld(bc),faq_ld(faqs)]
-    h=head(f'{d["title"]} - 은행나무요양원 인사이트',esc(d["description"]),path,extra_ld=ld,kw=", ".join(d.get("keywords",[d["category"]])))
+    ld=[art_ld(d["title"],d["description"],path,d["date"],d.get("modified",d["date"]),d["category"],d.get("keywords"),len(re.sub(r"\s","",strip(d["body"]))),[(x["title"],x["url"]) for x in d.get("sources",[])]),bc_ld(bc),faq_ld(faqs)]
+    h=head(f'{d["title"]} - 은행나무요양원 인사이트',esc(d["description"]),path,extra_ld=ld,kw=", ".join(d.get("keywords",[d["category"]])),extra_meta=f'<meta property="article:published_time" content="{d["date"]}T{d.get("time","07:00")[:5]}:00+09:00">\n<meta property="article:modified_time" content="{d.get("modified",d["date"])}T{d.get("time","07:00")[:5]}:00+09:00">\n<meta property="article:section" content="{esc(d["category"])}">')
     cta=f'<div class="callout"><p>요양원 입소와 등급 신청이 궁금하시면 편하게 문의하세요. 원장 박민경 <a href="tel:{TEL1}" style="white-space:nowrap">{TEL1}</a> · 은행나무요양원은 2027년 1월 준공 예정이며 사전 입소상담을 받고 있습니다.</p></div>'
     body=f'''{crumbs(bc)}
 <section class="page-hero" style="padding-top:0"><div class="wrap"><span class="eyebrow">{esc(d["category"])}</span><h1>{esc(d["title"])}</h1><p class="meta">{d["date"]} · 은행나무요양원 인사이트</p></div></section>
-<div class="page-body"><div class="wrap page-grid"><article class="prose"><div class="callout"><b>핵심 요약</b><ul style="margin:.382rem 0 0 1.272rem">{summ}</ul></div>{wrap_tables(body_h)}{faq_html(faqs)}{srcs}{cta}</article><aside class="side">{toc(secs)}{SIDECTA}</aside></div></div>
+<div class="page-body"><div class="wrap page-grid"><article class="prose"><div class="callout tldr"><b>핵심 요약</b><ul style="margin:.382rem 0 0 1.272rem">{summ}</ul></div>{wrap_tables(body_h)}{faq_html(faqs)}{srcs}{cta}</article><aside class="side">{toc(secs)}{SIDECTA}</aside></div></div>
 {related_html(rel)}'''
     W(f"insight/{d['slug']}/index.html",page(h,body))
 
@@ -199,9 +202,11 @@ def inject_home(posts):
     if not os.path.exists(p): return
     s=open(p,encoding="utf-8").read()
     cards="".join(f'<a class="guide-card" href="/insight/{d["slug"]}/"><small style="font-weight:700;color:var(--green2)">{esc(d["category"])} · {d["date"]}</small><b>{esc(d["title"])}</b><span>{esc(d["description"])}</span></a>' for d in posts[:3]) or ""
+    il=json.dumps({"@context":"https://schema.org","@type":"ItemList","name":"은행나무요양원 이용 가이드","itemListElement":[{"@type":"ListItem","position":i,"name":t,"url":f"{SITE}/guide/{g}/"} for i,(g,t,_) in enumerate(GUIDES,1)]},ensure_ascii=False,separators=(",",":"))
+    s=re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"ItemList".*?</script>',lambda m:'<script type="application/ld+json">'+il+'</script>',s,flags=re.S)
     blk=f'<!--INSIGHT_START-->{cards}<!--INSIGHT_END-->'
     s2=re.sub(r"<!--INSIGHT_START-->.*?<!--INSIGHT_END-->",lambda m:blk,s,flags=re.S)
-    if s2!=s: open(p,"w",encoding="utf-8").write(s2)
+    open(p,"w",encoding="utf-8").write(s2)
 
 def real_lastmod(urls):
     import hashlib
