@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-11-29",
-"h": "11bb52fdb968"
+"h": "3af9ef5bb645"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -170,6 +170,10 @@
 "/insight/ltc-grade4-monthly-plan/": {
 "d": "2026-11-29",
 "h": "915169abb2dc"
+},
+"/insight/ltc-grade5-cognitive-home-care-plan/": {
+"d": "2026-11-29",
+"h": "bf8d718858d3"
 },
 "/insight/ltc-score-how-calculated/": {
 "d": "2026-11-29",

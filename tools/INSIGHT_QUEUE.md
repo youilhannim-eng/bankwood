@@ -1,12 +1,11 @@
 # 인사이트 키워드 대기열
 
-대기 55 · 완료 28 · 보류 17
+대기 54 · 완료 29 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
 | 키워드 | 월 검색량 | 붙일 안내 페이지 |
 |---|---|---|
-| 장기요양5등급 | 550 | grade-compare |
 | 남양주요양병원 | 530 | vs-hospital |
 | 장기요양3등급 | 490 | grade-compare |
 | 하남요양원 | 480 | near-seoul |
@@ -77,7 +76,7 @@
 | 요양등급신청방법 | 3,760 | ltc-four-kinds-of-application |
 | 요양원비용 | 3,410 | who-pays-long-term-care |
 | 노인요양원 | 2,970 | elderly-nursing-home-legal-name-standards |
-| 방문요양 | 2,840 | home-visit-care-what-and-cost |
+| 방문요양 | 2,840 | ltc-grade5-cognitive-home-care-plan |
 | 요양원등급 | 2,220 | long-term-care-facility-rating-check |
 | 요양원요양병원차이 | 1,600 | hospital-to-nursing-home-when-to-move |
 | 주야간보호센터 | 1,560 | day-care-center-daily-routine-cost |
@@ -91,6 +90,7 @@
 | 노인요양시설 | 840 | nursing-facility-first-month-documents |
 | 장기요양4등급 | 700 | ltc-grade4-monthly-plan |
 | 장기요양인정신청 | 550 | ltc-application-30-days-timeline |
+| 장기요양5등급 | 550 | ltc-grade5-cognitive-home-care-plan |
 | 요양원입소 | 320 | before-admission-family-talk |
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
 | 요양시설 | 240 | nursing-facility-first-month-documents |
