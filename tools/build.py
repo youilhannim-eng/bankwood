@@ -33,10 +33,14 @@ def bc_ld(items):
     return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":SITE+u} for i,(n,u) in enumerate(items)]}
 def faq_ld(faqs):
     return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}
-def art_ld(title,desc,path,date,mod):
-    return {"@type":"Article","headline":title,"description":desc,"datePublished":date,"dateModified":mod,"inLanguage":"ko-KR",
+def art_ld(title,desc,path,date,mod,section=None,keywords=None,words=None):
+    d={"@type":"Article","headline":title,"description":desc,"datePublished":date,"dateModified":mod,"inLanguage":"ko-KR",
      "author":{"@id":SITE+"/#org"},"publisher":ORG,"about":{"@id":SITE+"/#org"},
      "mainEntityOfPage":SITE+path,"image":SITE+"/assets/og-image-v2.jpg"}
+    if section: d["articleSection"]=section
+    if keywords: d["keywords"]=", ".join(keywords)
+    if words: d["wordCount"]=words
+    return d
 def faq_html(faqs):
     return '<h2 id="faq">자주 묻는 질문</h2><div class="faq" style="padding:0">'+"".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faqs)+'</div>'
 def toc(secs,has_faq=True):
@@ -101,6 +105,7 @@ def render_hub():
     W("guide/index.html",page(h,body))
 
 # ── 인사이트
+CATS=["요양원 선택","비용·제도","등급·입소 절차","치매·돌봄","지역·생활","요양원 개원·운영"]
 ALLOWED=set("h2 h3 p ul ol li strong em a br table thead tbody tr th td blockquote figure img figcaption".split())
 def load_posts():
     posts=[]
@@ -119,7 +124,15 @@ def validate(posts):
         if d["slug"] in slugs: errs.append(f"{n}: slug 중복")
         if d["title"] in titles: errs.append(f"{n}: 제목 중복")
         slugs.add(d["slug"]); titles.add(d["title"])
-        if len(re.sub(r"\s","",strip(d["body"])))<1500: errs.append(f"{n}: 본문 1,500자(공백 제외) 미만")
+        nchar=len(re.sub(r"\s","",strip(d["body"])))
+        if nchar<1500: errs.append(f"{n}: 본문 1,500자(공백 제외) 미만")
+        if d["date"]>="2026-11-29":
+            if nchar<1700: errs.append(f"{n}: 새 글은 본문 1,700자(공백 제외) 이상 (지금 {nchar}자)")
+            if not d.get("sources"): errs.append(f"{n}: 새 글은 출처(sources) 1개 이상")
+            if len(re.findall(r"<h2",d["body"]))<6: errs.append(f"{n}: 새 글은 소제목(h2) 6개 이상")
+            if not re.search(r'href="/(guide|insight)/',d["body"]): errs.append(f"{n}: 본문에 사이트 안 링크 1개 이상")
+            if d["category"] not in CATS: errs.append(f"{n}: category는 {CATS} 중 하나")
+            if d.get("guide") and d["guide"] not in [g for g,_,_ in GUIDES]: errs.append(f"{n}: guide 값이 이용 가이드 목록에 없음")
         if len(d["summary"])!=3: errs.append(f"{n}: summary는 3줄")
         if not 3<=len(d["faq"])<=5: errs.append(f"{n}: FAQ 3~5개")
         tags=set(re.findall(r"</?([a-z0-9]+)",d["body"]))
@@ -142,11 +155,17 @@ def render_post(d,posts):
     body_h=d["body"]; secs=[]
     for i,t in enumerate(heads,1):
         body_h=body_h.replace(f"<h2>{t}</h2>",f'<h2 id="s{i}">{t}</h2>',1); secs.append((f"s{i}",strip(t),""))
-    others=[p for p in posts if p["slug"]!=d["slug"]][:3]
-    rel=[(o["title"],o["description"],f"/insight/{o['slug']}/") for o in others]
+    kw=set(d.get("keywords",[]))
+    def near(o):
+        return (4 if o.get("guide") and o.get("guide")==d.get("guide") else 0)+(3 if o["category"]==d["category"] else 0)+2*len(kw&set(o.get("keywords",[])))
+    cand=sorted([p for p in posts if p["slug"]!=d["slug"]],key=lambda o:(near(o),o["date"]),reverse=True)
+    gslugs=[s for s,_,_ in GUIDES]
+    has_g=d.get("guide") in gslugs
+    rel=[(o["title"],o["description"],f"/insight/{o['slug']}/") for o in cand[:2 if has_g else 3]]
+    if has_g: rel.append((gtitle(d["guide"]),"이용 가이드 · "+gsub(d["guide"]),f"/guide/{d['guide']}/"))
     rel+= [(gtitle(s),gsub(s),f"/guide/{s}/") for s in ("cost","grade","choose")][:max(0,3-len(rel))]
     faqs=[(f["q"],f["a"]) for f in d["faq"]]
-    ld=[art_ld(d["title"],d["description"],path,d["date"],d.get("modified",d["date"])),bc_ld(bc),faq_ld(faqs)]
+    ld=[art_ld(d["title"],d["description"],path,d["date"],d.get("modified",d["date"]),d["category"],d.get("keywords"),len(re.sub(r"\s","",strip(d["body"])))),bc_ld(bc),faq_ld(faqs)]
     h=head(f'{d["title"]} - 은행나무요양원 인사이트',esc(d["description"]),path,extra_ld=ld,kw=", ".join(d.get("keywords",[d["category"]])))
     cta=f'<div class="callout"><p>요양원 입소와 등급 신청이 궁금하시면 편하게 문의하세요. 원장 박민경 <a href="tel:{TEL1}" style="white-space:nowrap">{TEL1}</a> · 은행나무요양원은 2027년 1월 준공 예정이며 사전 입소상담을 받고 있습니다.</p></div>'
     body=f'''{crumbs(bc)}
@@ -160,7 +179,7 @@ def render_insight_index(posts):
     def card(d,cat=True):
         top=(esc(d["category"])+" · " if cat else "")+d["date"]
         return f'<a class="guide-card" href="/insight/{d["slug"]}/"><small style="font-weight:700;color:var(--green2)">{top}</small><b>{esc(d["title"])}</b><span>{esc(d["description"])}</span></a>'
-    ORDER=["요양원 선택","비용·제도","등급·입소 절차","치매·돌봄","지역·생활","요양원 개원·운영"]
+    ORDER=CATS
     cats=[c for c in ORDER if any(d["category"]==c for d in posts)]+sorted({d["category"] for d in posts}-set(ORDER))
     by={c:[d for d in posts if d["category"]==c] for c in cats}
     chips='<nav class="cat-nav" aria-label="주제별 보기"><a href="#latest">최신 글</a>'+"".join(f'<a href="#cat-{n}">{esc(c)} <i>{len(by[c])}</i></a>' for n,c in enumerate(cats,1))+'</nav>'
@@ -184,23 +203,44 @@ def inject_home(posts):
     s2=re.sub(r"<!--INSIGHT_START-->.*?<!--INSIGHT_END-->",lambda m:blk,s,flags=re.S)
     if s2!=s: open(p,"w",encoding="utf-8").write(s2)
 
+def real_lastmod(urls):
+    import hashlib
+    from datetime import timezone,timedelta
+    today=datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+    fp=os.path.join(ROOT,"tools/lastmod.json")
+    db=json.load(open(fp,encoding="utf-8")) if os.path.exists(fp) else {}
+    out=[]
+    for u,m,pr in urls:
+        f=os.path.join(ROOT,u.lstrip("/"),"index.html")
+        src=re.sub(r"\?v=[0-9a-f]{8}","",open(f,encoding="utf-8").read()) if os.path.exists(f) else u
+        # 바닥글·관련 글·홈의 최신 글 묶음만 바뀐 것은 '수정'으로 치지 않음 (가짜 최신 표시 방지)
+        for pat in (r"<footer>.*?</footer>",r'<section class="related">.*?</section>',r"<!--INSIGHT_START-->.*?<!--INSIGHT_END-->"):
+            src=re.sub(pat,"",src,flags=re.S)
+        h=hashlib.md5(src.encode()).hexdigest()[:12]
+        old=db.get(u)
+        if not old: db[u]={"h":h,"d":m}
+        elif old["h"]!=h: db[u]={"h":h,"d":max(today,m)}
+        out.append((u,db[u]["d"],pr))
+    json.dump(db,open(fp,"w",encoding="utf-8"),ensure_ascii=False,indent=0,sort_keys=True)
+    return out
 def write_feeds(posts):
     urls=[("/",TODAY,"1.0"),("/build/",TODAY,"0.8"),("/guide/",TODAY,"0.8"),("/insight/",posts[0]["date"] if posts else TODAY,"0.8")]
     urls+=[(f"/guide/{s}/",TODAY,"0.8") for s,_,_ in GUIDES]
     urls+=[(f"/insight/{d['slug']}/",d.get("modified",d["date"]),"0.6") for d in posts]
+    urls=real_lastmod(urls)
     x='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>\n" for u,m,pr in urls)+"</urlset>\n"
     W("sitemap.xml",x)
-    items="".join(f'<item><title>{esc(d["title"])}</title><link>{SITE}/insight/{d["slug"]}/</link><guid>{SITE}/insight/{d["slug"]}/</guid><pubDate>{datetime.strptime(d["date"],"%Y-%m-%d").strftime("%a, %d %b %Y 07:00:00 +0900")}</pubDate><description>{esc(d["description"])}</description></item>\n' for d in posts[:30])
-    W("rss.xml",f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>은행나무요양원 인사이트</title><link>{SITE}/insight/</link><description>요양원 선택·비용·등급·돌봄 정보</description><language>ko-KR</language>\n{items}</channel></rss>\n')
+    items="".join(f'<item><title>{esc(d["title"])}</title><link>{SITE}/insight/{d["slug"]}/</link><guid>{SITE}/insight/{d["slug"]}/</guid><pubDate>{datetime.strptime(d["date"]+" "+d.get("time","07:00")[:5],"%Y-%m-%d %H:%M").strftime("%a, %d %b %Y %H:%M:00 +0900")}</pubDate><category>{esc(d["category"])}</category><description>{esc(d["description"])}</description></item>\n' for d in posts[:30])
+    W("rss.xml",f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>은행나무요양원 인사이트</title><link>{SITE}/insight/</link><description>요양원 선택·비용·등급·돌봄 정보</description><language>ko-KR</language><lastBuildDate>{datetime.strptime(posts[0]["date"]+" "+posts[0].get("time","07:00")[:5],"%Y-%m-%d %H:%M").strftime("%a, %d %b %Y %H:%M:00 +0900") if posts else ""}</lastBuildDate>\n{items}</channel></rss>\n')
     head_p=os.path.join(ROOT,"tools/llms_head.txt")
     base=open(head_p,encoding="utf-8").read() if os.path.exists(head_p) else "# 은행나무요양원\n"
     ll=base.rstrip()+"\n\n## 이용 가이드\n"+"".join(f"- [{t}]({SITE}/guide/{s}/): {d}\n" for s,t,d in GUIDES)
-    if posts: ll+="\n## 인사이트 (최신순)\n"+"".join(f"- [{d['title']}]({SITE}/insight/{d['slug']}/): {d['description']}\n" for d in posts[:50])
+    if posts: ll+="\n## 인사이트 (최신순)\n"+"".join(f"- [{d['title']}]({SITE}/insight/{d['slug']}/): {d['description']}\n" for d in posts)
     W("llms.txt",ll)
     full=ll+"\n\n---\n# 전문\n"
     for s,p in PAGES.items():
         full+=f"\n\n## {p['h1']}\n{SITE}/guide/{s}/\n"+"\n".join(strip(b) for _,_,b in p["secs"])+"\n"+"\n".join(f"Q. {q}\nA. {a}" for q,a in p["faqs"])
-    for d in posts[:50]:
+    for d in posts[:60]:
         full+=f"\n\n## {d['title']}\n{SITE}/insight/{d['slug']}/\n{strip(d['body'])}\n"+"\n".join(f"Q. {f['q']}\nA. {f['a']}" for f in d["faq"])
     W("llms-full.txt",full)
 
@@ -215,7 +255,11 @@ def main():
     render_hub(); [render_post(d,posts) for d in posts]; render_insight_index(posts)
     inject_home(posts); write_feeds(posts)
     stamp_assets(ROOT)
-    print(f"OK 안내 {len(PAGES)}쪽 · 인사이트 {len(posts)}편")
+    import subprocess
+    r=subprocess.run([sys.executable,os.path.join(ROOT,"tools/check.py")],capture_output=True,text=True)
+    if r.returncode!=0:
+        print(r.stdout[-3000:]); print("점검 실패: 위 문제를 고친 뒤 다시 빌드하세요 (배포 금지)"); sys.exit(1)
+    print(f"OK 안내 {len(PAGES)}쪽 · 인사이트 {len(posts)}편 · 점검 통과")
 
 # ── 자산 주소에 내용 해시를 붙여, 파일이 바뀌면 방문자 브라우저가 새 파일을 받게 함
 def stamp_assets(root):
