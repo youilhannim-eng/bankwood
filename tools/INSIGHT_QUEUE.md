@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 52 · 완료 31 · 보류 17
+대기 51 · 완료 32 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -8,7 +8,6 @@
 |---|---|---|
 | 남양주요양병원 | 530 | vs-hospital |
 | 하남요양원 | 480 | near-seoul |
-| 치매전문요양원 | 390 | dementia |
 | 강남요양원 | 380 | seoul-nursing-home |
 | 노원구요양원 | 340 | nowon-jungnang |
 | 치매등급신청 | 300 | dementia |
@@ -67,7 +66,7 @@
 | 요양보호사 | 37,930 | care-worker-training-what-changed |
 | 요양병원 | 22,500 | nursing-hospital-caregiver-cost-insurance |
 | 장기요양등급 | 18,590 | ltc-grade-validity-renewal |
-| 요양원 | 18,120 | gagok-ginkgo-protected-tree |
+| 요양원 | 18,120 | dementia-care-unit-what-to-check |
 | 실버타운 | 10,700 | silver-town-health-decline-stay |
 | 장기요양보험 | 10,540 | long-term-care-2027-changes |
 | 장기요양등급신청 | 9,920 | ltc-grade-apply-by-family |
@@ -91,6 +90,7 @@
 | 장기요양5등급 | 550 | ltc-grade5-cognitive-home-care-plan |
 | 장기요양3등급 | 490 | ltc-grade3-limit-vs-grade2 |
 | 시설급여 | 440 | facility-benefit-daily-cost-bill |
+| 치매전문요양원 | 390 | dementia-care-unit-what-to-check |
 | 요양원입소 | 320 | before-admission-family-talk |
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
 | 요양시설 | 240 | nursing-facility-first-month-documents |
