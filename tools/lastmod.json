@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-11-30",
-"h": "0b722f4d8b6f"
+"h": "965e1e65c94c"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -122,6 +122,10 @@
 "/insight/elderly-nursing-home-legal-name-standards/": {
 "d": "2026-11-29",
 "h": "dce93d809cc6"
+},
+"/insight/facility-benefit-daily-cost-bill/": {
+"d": "2026-11-30",
+"h": "014e423154c1"
 },
 "/insight/gagok-ginkgo-protected-tree/": {
 "d": "2026-11-29",

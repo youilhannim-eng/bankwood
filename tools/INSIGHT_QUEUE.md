@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 53 · 완료 30 · 보류 17
+대기 52 · 완료 31 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -8,7 +8,6 @@
 |---|---|---|
 | 남양주요양병원 | 530 | vs-hospital |
 | 하남요양원 | 480 | near-seoul |
-| 시설급여 | 440 | ltc-insurance |
 | 치매전문요양원 | 390 | dementia |
 | 강남요양원 | 380 | seoul-nursing-home |
 | 노원구요양원 | 340 | nowon-jungnang |
@@ -91,6 +90,7 @@
 | 장기요양인정신청 | 550 | ltc-application-30-days-timeline |
 | 장기요양5등급 | 550 | ltc-grade5-cognitive-home-care-plan |
 | 장기요양3등급 | 490 | ltc-grade3-limit-vs-grade2 |
+| 시설급여 | 440 | facility-benefit-daily-cost-bill |
 | 요양원입소 | 320 | before-admission-family-talk |
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
 | 요양시설 | 240 | nursing-facility-first-month-documents |
