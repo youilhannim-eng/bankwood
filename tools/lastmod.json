@@ -92,8 +92,8 @@
 "h": "3096c20602e0"
 },
 "/insight/": {
-"d": "2026-12-01",
-"h": "77d2492d655e"
+"d": "2026-12-02",
+"h": "e66c81ae2630"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -114,6 +114,10 @@
 "/insight/dementia-center-three-step-checkup/": {
 "d": "2026-11-30",
 "h": "245b0a928509"
+},
+"/insight/dementia-grade-application-order-cost/": {
+"d": "2026-12-02",
+"h": "38b199b1d88c"
 },
 "/insight/dementia-grade-assessment-prep/": {
 "d": "2026-11-29",
