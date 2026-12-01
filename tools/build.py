@@ -270,10 +270,10 @@ def main():
 def stamp_assets(root):
     import hashlib,re,os
     h={}
-    for n in ("style.css","fx.css","fx.js"):
+    for n in ("style.css","fx.css","fx.js","scroll.js"):
         p=os.path.join(root,"assets",n)
         if os.path.exists(p): h[n]=hashlib.md5(open(p,"rb").read()).hexdigest()[:8]
-    pat=re.compile(r'/assets/(style\.css|fx\.css|fx\.js)(\?v=[0-9a-f]+)?')
+    pat=re.compile(r'/assets/(style\.css|fx\.css|fx\.js|scroll\.js)(\?v=[0-9a-f]+)?')
     for d,_,fs in os.walk(root):
         if "/tools" in d or "/.git" in d or "/content" in d: continue
         for f in fs:
