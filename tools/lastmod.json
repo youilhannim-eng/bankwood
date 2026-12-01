@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-01",
-"h": "23eeefd567a3"
+"h": "77d2492d655e"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -174,6 +174,10 @@
 "/insight/ltc-grade-validity-renewal/": {
 "d": "2026-11-29",
 "h": "42d8db3c1349"
+},
+"/insight/ltc-grade2-home-or-facility/": {
+"d": "2026-12-01",
+"h": "134a9407685c"
 },
 "/insight/ltc-grade3-limit-vs-grade2/": {
 "d": "2026-11-30",
