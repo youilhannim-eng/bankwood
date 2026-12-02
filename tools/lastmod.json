@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-02",
-"h": "e66c81ae2630"
+"h": "dc981a5e2cc3"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -210,6 +210,10 @@
 "/insight/nursing-facility-first-month-documents/": {
 "d": "2026-11-29",
 "h": "e48e17b60ffb"
+},
+"/insight/nursing-home-startup-designation-renewal/": {
+"d": "2026-12-02",
+"h": "7107ea953b36"
 },
 "/insight/nursing-hospital-caregiver-cost-insurance/": {
 "d": "2026-11-29",
