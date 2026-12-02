@@ -92,8 +92,8 @@
 "h": "3096c20602e0"
 },
 "/insight/": {
-"d": "2026-12-02",
-"h": "dc981a5e2cc3"
+"d": "2026-12-03",
+"h": "94631963e09c"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -178,6 +178,10 @@
 "/insight/ltc-grade-validity-renewal/": {
 "d": "2026-11-29",
 "h": "42d8db3c1349"
+},
+"/insight/ltc-grade1-nursing-care-options/": {
+"d": "2026-12-03",
+"h": "a05e190f5abc"
 },
 "/insight/ltc-grade2-home-or-facility/": {
 "d": "2026-12-01",
