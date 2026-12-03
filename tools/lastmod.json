@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-03",
-"h": "94631963e09c"
+"h": "a8a10d1d1ebe"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -214,6 +214,10 @@
 "/insight/nursing-facility-first-month-documents/": {
 "d": "2026-11-29",
 "h": "e48e17b60ffb"
+},
+"/insight/nursing-home-recommendation-red-flags/": {
+"d": "2026-12-03",
+"h": "ea96813fbe6f"
 },
 "/insight/nursing-home-startup-designation-renewal/": {
 "d": "2026-12-02",
