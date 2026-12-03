@@ -92,8 +92,8 @@
 "h": "3096c20602e0"
 },
 "/insight/": {
-"d": "2026-12-03",
-"h": "a8a10d1d1ebe"
+"d": "2026-12-04",
+"h": "8326d92a0faa"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -166,6 +166,10 @@
 "/insight/ltc-application-30-days-timeline/": {
 "d": "2026-11-29",
 "h": "db9532988484"
+},
+"/insight/ltc-copay-table-by-grade-2026/": {
+"d": "2026-12-04",
+"h": "5647b1cb81fe"
 },
 "/insight/ltc-four-kinds-of-application/": {
 "d": "2026-11-29",
