@@ -37,25 +37,21 @@
     });
   }
 
-  /* 2. 세월의 길 */
+  /* 2. 세월의 길 — 화면을 붙잡지 않는다. 보이면 연도·수령 숫자만 한 번 올라간다 */
   var road=document.querySelector("[data-road]");
-  if(road){
-    var track=road.querySelector(".sx-track ol"), yearEl=road.querySelector("[data-year]"), ageEl=road.querySelector("[data-age]");
-    var cards=[].slice.call(track.children), stretch=0;
-    var size=function(){
-      stretch=Math.max(0,track.scrollWidth-road.querySelector(".sx-track").clientWidth);
-      road.style.height=(innerHeight+stretch)+"px";
-    };
-    size(); addEventListener("resize",size); addEventListener("load",size);
-    jobs.push(function(){
-      var p=clamp((scrollY-pageY(road))/Math.max(1,stretch),0,1);
-      track.style.transform="translate3d("+(-p*stretch).toFixed(1)+"px,0,0)";
-      var year=Math.round(1982+p*45);
-      yearEl.textContent=year; ageEl.textContent=550+(year-1982);
-      var on=Math.min(cards.length-1,Math.round(p*(cards.length-1)));
-      cards.forEach(function(c,i){c.classList.toggle("now",i===on)});
-      road.style.setProperty("--p",p.toFixed(3));
-    });
+  if(road && "IntersectionObserver" in window){
+    var yearEl=road.querySelector("[data-year]"), ageEl=road.querySelector("[data-age]");
+    yearEl.textContent="1982"; ageEl.textContent="550";
+    var io=new IntersectionObserver(function(es){
+      if(!es[0].isIntersecting) return; io.disconnect();
+      var t0=performance.now(), D=1400;
+      (function tick(now){
+        var p=clamp((now-t0)/D,0,1), e=1-Math.pow(1-p,3), year=Math.round(1982+e*45);
+        yearEl.textContent=year; ageEl.textContent=550+(year-1982);
+        if(p<1) requestAnimationFrame(tick);
+      })(t0);
+    },{threshold:0.35});
+    io.observe(road);
   }
 
   /* 3. 입소 길 */
@@ -83,7 +79,6 @@
   /* 은행잎 흔들림은 화면에 보일 때만 계속 */
   var start=function(){
     kick();
-    if(leafJob){ (function idle(now){ if(scrollY<innerHeight*1.5 && !document.hidden) leafJob(now); requestAnimationFrame(idle); })(performance.now()); }
   };
   /* 첫 화면이 다 뜬 뒤에 시작해 로딩을 방해하지 않는다 */
   if(document.readyState==="complete") setTimeout(start,800); else addEventListener("load",function(){setTimeout(start,800)});
