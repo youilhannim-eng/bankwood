@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-04",
-"h": "8326d92a0faa"
+"h": "0429c77dc0eb"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -218,6 +218,10 @@
 "/insight/nursing-facility-first-month-documents/": {
 "d": "2026-11-29",
 "h": "e48e17b60ffb"
+},
+"/insight/nursing-home-consulting-what-to-delegate/": {
+"d": "2026-12-04",
+"h": "f7e865127aa0"
 },
 "/insight/nursing-home-recommendation-red-flags/": {
 "d": "2026-12-03",
