@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 42 · 완료 41 · 보류 17
+대기 41 · 완료 42 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -17,7 +17,6 @@
 | 경기도요양원 | 230 | near-seoul |
 | 별내요양원 | 180 | namyangju-areas |
 | 다산요양원 | 140 | namyangju-areas |
-| 마석요양원 | 130 | namyangju |
 | 서울근교요양원 | 120 | near-seoul |
 | 요양원입소절차 | 110 | admission |
 | 덕소요양원 | 110 | namyangju-areas |
@@ -94,6 +93,7 @@
 | 요양원컨설팅 | 170 | nursing-home-consulting-what-to-delegate |
 | 요양원본인부담금 | 170 | nursing-home-non-covered-costs-four-items |
 | 좋은요양원 | 150 | good-nursing-home-cctv-and-public-info |
+| 마석요양원 | 130 | maseok-nursing-home-visit-route |
 
 ## 보류 (다른 지역·과장 표현·금액 확정 전)
 
