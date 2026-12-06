@@ -44,20 +44,20 @@
 "h": "777595c3567b"
 },
 "/guide/grade-compare/": {
-"d": "2026-11-29",
-"h": "5bb045297e7f"
+"d": "2026-12-07",
+"h": "b8995a7fbbb7"
 },
 "/guide/grade/": {
-"d": "2026-11-29",
-"h": "72a8c7e59ac1"
+"d": "2026-12-07",
+"h": "3e9a7051d669"
 },
 "/guide/home-care/": {
 "d": "2026-11-29",
 "h": "bcefcfb3fa9c"
 },
 "/guide/ltc-insurance/": {
-"d": "2026-12-01",
-"h": "81e240106d96"
+"d": "2026-12-07",
+"h": "d9761219b18f"
 },
 "/guide/namyangju-areas/": {
 "d": "2026-11-29",
@@ -92,8 +92,8 @@
 "h": "3096c20602e0"
 },
 "/insight/": {
-"d": "2026-12-06",
-"h": "72260c756caa"
+"d": "2026-12-07",
+"h": "2f9302c747c2"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -182,6 +182,10 @@
 "/insight/ltc-grade-apply-by-family/": {
 "d": "2026-11-29",
 "h": "363cd20c265d"
+},
+"/insight/ltc-grade-how-to-and-if-denied/": {
+"d": "2026-12-07",
+"h": "98859730c978"
 },
 "/insight/ltc-grade-validity-renewal/": {
 "d": "2026-11-29",
