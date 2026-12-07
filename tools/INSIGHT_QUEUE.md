@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 38 · 완료 45 · 보류 17
+대기 37 · 완료 46 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -23,7 +23,6 @@
 | 남양주실버타운 | 100 | silvertown |
 | 장기요양시설급여 | 90 | ltc-insurance |
 | 구리요양원추천 | 80 | choose |
-| 요양원설립 | 50 | open-nursing-home |
 | 오남요양원 | 50 | namyangju-areas |
 | 수동요양원 | 50 | namyangju-areas |
 | 호평요양원 | 40 | namyangju-areas |
@@ -94,6 +93,7 @@
 | 요양원입소절차 | 110 | nursing-home-admission-first-two-weeks |
 | 요양등급받는방법 | 90 | ltc-grade-how-to-and-if-denied |
 | 요양원인수 | 50 | nursing-home-acquisition-due-diligence |
+| 요양원설립 | 50 | nursing-home-establishment-land-ownership |
 
 ## 보류 (다른 지역·과장 표현·금액 확정 전)
 
