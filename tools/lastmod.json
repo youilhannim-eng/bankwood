@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-07",
-"h": "2f9302c747c2"
+"h": "7621a763ffb1"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -234,6 +234,10 @@
 "/insight/nursing-home-acquisition-due-diligence/": {
 "d": "2026-12-06",
 "h": "b471bef5e50d"
+},
+"/insight/nursing-home-admission-first-two-weeks/": {
+"d": "2026-12-07",
+"h": "2030d68e5b7b"
 },
 "/insight/nursing-home-consulting-what-to-delegate/": {
 "d": "2026-12-04",
