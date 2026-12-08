@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 37 · 완료 46 · 보류 17
+대기 36 · 완료 47 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -21,7 +21,6 @@
 | 덕소요양원 | 110 | namyangju-areas |
 | 남양주요양원추천 | 110 | choose |
 | 남양주실버타운 | 100 | silvertown |
-| 장기요양시설급여 | 90 | ltc-insurance |
 | 구리요양원추천 | 80 | choose |
 | 오남요양원 | 50 | namyangju-areas |
 | 수동요양원 | 50 | namyangju-areas |
@@ -75,14 +74,14 @@
 | 장기요양인정신청 | 550 | ltc-application-30-days-timeline |
 | 장기요양5등급 | 550 | ltc-grade5-cognitive-home-care-plan |
 | 장기요양3등급 | 490 | ltc-grade3-limit-vs-grade2 |
-| 시설급여 | 440 | facility-benefit-daily-cost-bill |
+| 시설급여 | 440 | facility-benefit-hospital-leave-50-percent |
 | 치매전문요양원 | 390 | dementia-care-unit-what-to-check |
 | 요양원입소 | 320 | before-admission-family-talk |
 | 치매등급신청 | 300 | dementia-grade-application-order-cost |
 | 장기요양2등급 | 280 | ltc-grade2-home-or-facility |
 | 요양원창업 | 280 | nursing-home-startup-designation-renewal |
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
-| 요양시설 | 240 | nursing-facility-first-month-documents |
+| 요양시설 | 240 | facility-benefit-hospital-leave-50-percent |
 | 장기요양1등급 | 200 | ltc-grade1-nursing-care-options |
 | 요양원추천 | 200 | nursing-home-recommendation-red-flags |
 | 장기요양본인부담금 | 190 | ltc-copay-table-by-grade-2026 |
@@ -91,6 +90,7 @@
 | 좋은요양원 | 150 | good-nursing-home-cctv-and-public-info |
 | 마석요양원 | 130 | maseok-nursing-home-visit-route |
 | 요양원입소절차 | 110 | nursing-home-admission-first-two-weeks |
+| 장기요양시설급여 | 90 | facility-benefit-hospital-leave-50-percent |
 | 요양등급받는방법 | 90 | ltc-grade-how-to-and-if-denied |
 | 요양원인수 | 50 | nursing-home-acquisition-due-diligence |
 | 요양원설립 | 50 | nursing-home-establishment-land-ownership |
