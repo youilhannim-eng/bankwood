@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 35 · 완료 48 · 보류 17
+대기 34 · 완료 49 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -30,7 +30,6 @@
 | 화도읍요양원 | 20 | namyangju |
 | 화도요양원 | 20 | namyangju |
 | 천마산요양원 | 10 | namyangju |
-| 남양주치매요양원 | 10 | dementia |
 | 경기북부요양원 | 10 | near-seoul |
 | 평내호평요양원 | 0 | namyangju-areas |
 | 진건요양원 | 0 | namyangju-areas |
@@ -64,7 +63,7 @@
 | 치매등급 | 1,470 | dementia-grade-assessment-prep |
 | 서울요양원 | 1,420 | seoul-good-care-certified-nursing-home |
 | 요양원입소조건 | 1,360 | grade3-5-facility-admission-conditions |
-| 치매요양원 | 1,130 | dementia-unit-requirements |
+| 치매요양원 | 1,130 | namyangju-dementia-center-support-before-nursing-home |
 | 인지지원등급 | 1,000 | dementia-grade-assessment-prep |
 | 남양주요양원 | 900 | namyangju-nursing-home-local-windows |
 | 강동구요양원 | 900 | gangdong-gu-care-programs-nursing-home |
@@ -94,6 +93,7 @@
 | 요양등급받는방법 | 90 | ltc-grade-how-to-and-if-denied |
 | 요양원인수 | 50 | nursing-home-acquisition-due-diligence |
 | 요양원설립 | 50 | nursing-home-establishment-land-ownership |
+| 남양주치매요양원 | 10 | namyangju-dementia-center-support-before-nursing-home |
 
 ## 보류 (다른 지역·과장 표현·금액 확정 전)
 
