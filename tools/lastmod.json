@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-10",
-"h": "8f0928371b70"
+"h": "21b936d34f09"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -258,6 +258,10 @@
 "/insight/nursing-home-establishment-land-ownership/": {
 "d": "2026-12-08",
 "h": "ca0079c75781"
+},
+"/insight/nursing-home-franchise-before-contract/": {
+"d": "2026-12-10",
+"h": "c07358c24d85"
 },
 "/insight/nursing-home-non-covered-costs-four-items/": {
 "d": "2026-12-05",
