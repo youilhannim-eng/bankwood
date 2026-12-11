@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-11",
-"h": "9b86ef706c5a"
+"h": "6a700c474cf4"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-11-29",
@@ -234,6 +234,10 @@
 "/insight/namyangju-nursing-home-local-windows/": {
 "d": "2026-11-29",
 "h": "04045ef9eec7"
+},
+"/insight/namyangju-nursing-hospital-caregiver-pilot-criteria/": {
+"d": "2026-12-11",
+"h": "ae515a629976"
 },
 "/insight/namyangju-silver-town-public-senior-housing/": {
 "d": "2026-12-09",

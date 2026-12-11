@@ -1,12 +1,11 @@
 # 인사이트 키워드 대기열
 
-대기 31 · 완료 52 · 보류 17
+대기 30 · 완료 53 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
 | 키워드 | 월 검색량 | 붙일 안내 페이지 |
 |---|---|---|
-| 남양주요양병원 | 530 | vs-hospital |
 | 하남요양원 | 480 | near-seoul |
 | 강남요양원 | 380 | seoul-nursing-home |
 | 노원구요양원 | 340 | nowon-jungnang |
@@ -44,7 +43,7 @@
 |---|---|---|
 | 노인장기요양보험 | 51,000 | long-term-care-2027-changes |
 | 요양보호사 | 37,930 | care-worker-training-what-changed |
-| 요양병원 | 22,500 | nursing-hospital-caregiver-cost-insurance |
+| 요양병원 | 22,500 | namyangju-nursing-hospital-caregiver-pilot-criteria |
 | 장기요양등급 | 18,590 | ltc-grade-validity-renewal |
 | 요양원 | 18,120 | dementia-care-unit-what-to-check |
 | 실버타운 | 10,700 | silver-town-health-decline-stay |
@@ -68,6 +67,7 @@
 | 장기요양4등급 | 700 | ltc-grade4-monthly-plan |
 | 장기요양인정신청 | 550 | ltc-application-30-days-timeline |
 | 장기요양5등급 | 550 | ltc-grade5-cognitive-home-care-plan |
+| 남양주요양병원 | 530 | namyangju-nursing-hospital-caregiver-pilot-criteria |
 | 장기요양3등급 | 490 | ltc-grade3-limit-vs-grade2 |
 | 시설급여 | 440 | facility-benefit-hospital-leave-50-percent |
 | 치매전문요양원 | 390 | dementia-care-unit-what-to-check |
