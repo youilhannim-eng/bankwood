@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 30 · 완료 53 · 보류 17
+대기 29 · 완료 54 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -11,7 +11,6 @@
 | 노원구요양원 | 340 | nowon-jungnang |
 | 송파요양원 | 290 | gangdong-songpa |
 | 구리요양원 | 280 | near-seoul |
-| 진접요양원 | 260 | namyangju-areas |
 | 중랑구요양원 | 260 | nowon-jungnang |
 | 경기도요양원 | 230 | near-seoul |
 | 별내요양원 | 180 | namyangju-areas |
@@ -75,6 +74,7 @@
 | 치매등급신청 | 300 | dementia-grade-application-order-cost |
 | 장기요양2등급 | 280 | ltc-grade2-home-or-facility |
 | 요양원창업 | 280 | nursing-home-startup-designation-renewal |
+| 진접요양원 | 260 | jinjeop-nursing-home-namyangju-elderly-by-area |
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
 | 요양시설 | 240 | facility-benefit-hospital-leave-50-percent |
 | 장기요양1등급 | 200 | ltc-grade1-nursing-care-options |
