@@ -25,8 +25,9 @@
       A={x:r.right+scrollX+6, y:r.top+scrollY+r.height/2-24};
       B={x:t.left+scrollX+t.width/2-20, y:t.top+scrollY-34};
     };
-    measure(); addEventListener("resize",measure); addEventListener("load",measure);
+    requestAnimationFrame(measure); addEventListener("resize",measure); addEventListener("load",measure);
     jobs.push(leafJob=function(now){
+      if(!A) return;
       var span=Math.max(1,B.y-A.y), p=clamp(scrollY/(span*1.05),0,1);
       var ease=p*p*(3-2*p);
       var x=lerp(A.x,B.x,ease)+Math.sin(p*Math.PI*3)*42*(1-p);

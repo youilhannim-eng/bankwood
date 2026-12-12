@@ -64,7 +64,7 @@ def footer():
     <p style="margin-top:var(--s3)">© 2026 은행나무요양원. All rights reserved. · bankwood.co.kr</p>
   </div>
 </footer>
-<div class="mcall"><a href="tel:010-2109-7717">📞 사전 상담하기</a><a href="/#location">오시는 길</a></div>'''
+<div class="mcall"><a href="tel:010-2109-7717"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>사전 상담하기</a><a href="/#location">오시는 길</a></div>'''
 
 def head(title,desc,path,og_title=None,extra_ld=None,kw="",extra_meta=""):
     url=SITE+path

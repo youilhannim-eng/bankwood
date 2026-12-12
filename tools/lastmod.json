@@ -1,318 +1,318 @@
 {
 "/": {
-"d": "2026-12-01",
-"h": "124207809b78"
+"d": "2026-12-13",
+"h": "bb3f137355bc"
 },
 "/build/": {
-"d": "2026-11-29",
-"h": "492de589deb9"
+"d": "2026-12-13",
+"h": "5e2c4ef8afdd"
 },
 "/guide/": {
-"d": "2026-11-29",
-"h": "73ef45f655f3"
+"d": "2026-12-13",
+"h": "3ba2a733289f"
 },
 "/guide/admission/": {
-"d": "2026-11-29",
-"h": "b2cefd196b23"
+"d": "2026-12-13",
+"h": "7ea647d35350"
 },
 "/guide/care-worker/": {
-"d": "2026-11-29",
-"h": "49e867389498"
+"d": "2026-12-13",
+"h": "5cf4c1a5586f"
 },
 "/guide/choose/": {
-"d": "2026-11-29",
-"h": "4c5df6e12d8c"
+"d": "2026-12-13",
+"h": "8fa337193698"
 },
 "/guide/cognitive-support-grade/": {
-"d": "2026-11-29",
-"h": "261534adb937"
+"d": "2026-12-13",
+"h": "44413101425b"
 },
 "/guide/cost/": {
-"d": "2026-11-29",
-"h": "f9fab1f2930b"
+"d": "2026-12-13",
+"h": "2903c883b547"
 },
 "/guide/dementia/": {
-"d": "2026-12-01",
-"h": "95a71a19651b"
+"d": "2026-12-13",
+"h": "f22b604ebe9f"
 },
 "/guide/facility-rating/": {
-"d": "2026-11-29",
-"h": "685e3bc7b84f"
+"d": "2026-12-13",
+"h": "d3b6ae0aedac"
 },
 "/guide/gangdong-songpa/": {
-"d": "2026-11-29",
-"h": "777595c3567b"
+"d": "2026-12-13",
+"h": "e6e2d30f0bf3"
 },
 "/guide/grade-compare/": {
-"d": "2026-12-07",
-"h": "b8995a7fbbb7"
+"d": "2026-12-13",
+"h": "1e2f4b442e85"
 },
 "/guide/grade/": {
-"d": "2026-12-07",
-"h": "3e9a7051d669"
+"d": "2026-12-13",
+"h": "06d94ca741e0"
 },
 "/guide/home-care/": {
-"d": "2026-11-29",
-"h": "bcefcfb3fa9c"
+"d": "2026-12-13",
+"h": "ff865d0c7f55"
 },
 "/guide/ltc-insurance/": {
-"d": "2026-12-07",
-"h": "d9761219b18f"
+"d": "2026-12-13",
+"h": "48bbc4887f97"
 },
 "/guide/namyangju-areas/": {
-"d": "2026-11-29",
-"h": "a8372d7db665"
+"d": "2026-12-13",
+"h": "c34fd3a34814"
 },
 "/guide/namyangju/": {
-"d": "2026-11-29",
-"h": "28fd6fa06335"
+"d": "2026-12-13",
+"h": "185cca8f4089"
 },
 "/guide/near-seoul/": {
-"d": "2026-11-29",
-"h": "7265991c24d9"
+"d": "2026-12-13",
+"h": "5405fab6aeed"
 },
 "/guide/nowon-jungnang/": {
-"d": "2026-11-29",
-"h": "1a115644b4e7"
+"d": "2026-12-13",
+"h": "ce19a60cf5a0"
 },
 "/guide/open-nursing-home/": {
-"d": "2026-11-29",
-"h": "0d094977ec42"
+"d": "2026-12-13",
+"h": "bf8f37ee5fd7"
 },
 "/guide/seoul-nursing-home/": {
-"d": "2026-11-29",
-"h": "4f0e4abb4267"
+"d": "2026-12-13",
+"h": "75bbf0d2cfce"
 },
 "/guide/silvertown/": {
-"d": "2026-11-29",
-"h": "2a426bd51c56"
+"d": "2026-12-13",
+"h": "d219f33ebb51"
 },
 "/guide/vs-hospital/": {
-"d": "2026-11-29",
-"h": "3096c20602e0"
+"d": "2026-12-13",
+"h": "dc4e7f4793f9"
 },
 "/insight/": {
 "d": "2026-12-13",
-"h": "f2b9b797d362"
+"h": "769f64e67793"
 },
 "/insight/before-admission-family-talk/": {
-"d": "2026-11-29",
-"h": "5541c1f6e58c"
+"d": "2026-12-13",
+"h": "5aa9a0a343ca"
 },
 "/insight/byeollae-nursing-home-dong-vs-myeon/": {
 "d": "2026-12-13",
-"h": "7874f59b4e41"
+"h": "c7837cb8a245"
 },
 "/insight/care-worker-training-what-changed/": {
-"d": "2026-11-29",
-"h": "3ebaccb4d2d2"
+"d": "2026-12-13",
+"h": "cd8c300ea87e"
 },
 "/insight/day-care-center-daily-routine-cost/": {
-"d": "2026-11-29",
-"h": "2dfa29b79c9b"
+"d": "2026-12-13",
+"h": "cf982bd776ab"
 },
 "/insight/dementia-care-unit-what-to-check/": {
-"d": "2026-12-01",
-"h": "8b0a53618404"
+"d": "2026-12-13",
+"h": "856dae6dc9e7"
 },
 "/insight/dementia-center-three-step-checkup/": {
-"d": "2026-11-30",
-"h": "245b0a928509"
+"d": "2026-12-13",
+"h": "5d6821fd4997"
 },
 "/insight/dementia-grade-application-order-cost/": {
-"d": "2026-12-02",
-"h": "38b199b1d88c"
+"d": "2026-12-13",
+"h": "ebf1533f92b9"
 },
 "/insight/dementia-grade-assessment-prep/": {
-"d": "2026-11-29",
-"h": "20b1b0fdd0d0"
+"d": "2026-12-13",
+"h": "6b9d93c78cbe"
 },
 "/insight/dementia-unit-requirements/": {
-"d": "2026-12-01",
-"h": "726277a6a3dd"
+"d": "2026-12-13",
+"h": "e5bea063451b"
 },
 "/insight/elderly-nursing-home-legal-name-standards/": {
-"d": "2026-11-29",
-"h": "dce93d809cc6"
+"d": "2026-12-13",
+"h": "e00f327ba24a"
 },
 "/insight/facility-benefit-daily-cost-bill/": {
-"d": "2026-11-30",
-"h": "014e423154c1"
+"d": "2026-12-13",
+"h": "50e0db7c0bd2"
 },
 "/insight/facility-benefit-hospital-leave-50-percent/": {
-"d": "2026-12-08",
-"h": "b11579cb73f5"
+"d": "2026-12-13",
+"h": "b228c0d0794c"
 },
 "/insight/gagok-ginkgo-protected-tree/": {
-"d": "2026-11-29",
-"h": "3d9dbdb83c5a"
+"d": "2026-12-13",
+"h": "4b771065001c"
 },
 "/insight/gangdong-gu-care-programs-nursing-home/": {
-"d": "2026-11-29",
-"h": "a121d8f0b91d"
+"d": "2026-12-13",
+"h": "80eb099549dc"
 },
 "/insight/good-nursing-home-cctv-and-public-info/": {
-"d": "2026-12-05",
-"h": "d2b42c82736b"
+"d": "2026-12-13",
+"h": "0f383e145031"
 },
 "/insight/grade3-5-facility-admission-conditions/": {
-"d": "2026-11-29",
-"h": "6ebb068cf164"
+"d": "2026-12-13",
+"h": "392a9ac74b0e"
 },
 "/insight/home-visit-care-what-and-cost/": {
-"d": "2026-11-29",
-"h": "52f170042182"
+"d": "2026-12-13",
+"h": "1377e8190398"
 },
 "/insight/hospital-to-nursing-home-when-to-move/": {
-"d": "2026-11-29",
-"h": "6f72872eae3d"
+"d": "2026-12-13",
+"h": "5747285b060f"
 },
 "/insight/hwado-eup-nursing-home-by-neighborhood/": {
-"d": "2026-12-11",
-"h": "32c0120da1c5"
+"d": "2026-12-13",
+"h": "6fc5d99fd612"
 },
 "/insight/jinjeop-nursing-home-namyangju-elderly-by-area/": {
-"d": "2026-12-12",
-"h": "7542ba737001"
+"d": "2026-12-13",
+"h": "d8fa885698db"
 },
 "/insight/long-term-care-2027-changes/": {
-"d": "2026-11-29",
-"h": "2f819252f63f"
+"d": "2026-12-13",
+"h": "ba58f32405cb"
 },
 "/insight/long-term-care-facility-rating-check/": {
-"d": "2026-11-29",
-"h": "0315e50e11b4"
+"d": "2026-12-13",
+"h": "2b68f866ee14"
 },
 "/insight/ltc-application-30-days-timeline/": {
-"d": "2026-11-29",
-"h": "db9532988484"
+"d": "2026-12-13",
+"h": "7f3e08ef65dc"
 },
 "/insight/ltc-copay-table-by-grade-2026/": {
-"d": "2026-12-04",
-"h": "5647b1cb81fe"
+"d": "2026-12-13",
+"h": "afa707b26002"
 },
 "/insight/ltc-four-kinds-of-application/": {
-"d": "2026-11-29",
-"h": "99b80512ec0f"
+"d": "2026-12-13",
+"h": "2cbf6410398d"
 },
 "/insight/ltc-grade-apply-by-family/": {
-"d": "2026-11-29",
-"h": "363cd20c265d"
+"d": "2026-12-13",
+"h": "2bad8cc97366"
 },
 "/insight/ltc-grade-how-to-and-if-denied/": {
-"d": "2026-12-07",
-"h": "98859730c978"
+"d": "2026-12-13",
+"h": "2275a4dc23f2"
 },
 "/insight/ltc-grade-validity-renewal/": {
-"d": "2026-11-29",
-"h": "42d8db3c1349"
+"d": "2026-12-13",
+"h": "4d1771cece37"
 },
 "/insight/ltc-grade1-nursing-care-options/": {
-"d": "2026-12-03",
-"h": "a05e190f5abc"
+"d": "2026-12-13",
+"h": "934425103366"
 },
 "/insight/ltc-grade2-home-or-facility/": {
-"d": "2026-12-01",
-"h": "134a9407685c"
+"d": "2026-12-13",
+"h": "2b2fbb97e3b2"
 },
 "/insight/ltc-grade3-limit-vs-grade2/": {
-"d": "2026-11-30",
-"h": "efa8167d9119"
+"d": "2026-12-13",
+"h": "6c9ac828f5eb"
 },
 "/insight/ltc-grade4-monthly-plan/": {
-"d": "2026-11-29",
-"h": "915169abb2dc"
+"d": "2026-12-13",
+"h": "6a410b578b9c"
 },
 "/insight/ltc-grade5-cognitive-home-care-plan/": {
-"d": "2026-11-29",
-"h": "bf8d718858d3"
+"d": "2026-12-13",
+"h": "93d8ca717241"
 },
 "/insight/ltc-score-how-calculated/": {
-"d": "2026-11-29",
-"h": "747404391885"
+"d": "2026-12-13",
+"h": "71c044f1752c"
 },
 "/insight/maseok-nursing-home-visit-route/": {
-"d": "2026-12-06",
-"h": "cde9a54998db"
+"d": "2026-12-13",
+"h": "b05d442257c0"
 },
 "/insight/namyangju-dementia-center-support-before-nursing-home/": {
-"d": "2026-12-09",
-"h": "2033430b2deb"
+"d": "2026-12-13",
+"h": "8d95b7fed4a6"
 },
 "/insight/namyangju-nursing-home-local-windows/": {
-"d": "2026-11-29",
-"h": "04045ef9eec7"
+"d": "2026-12-13",
+"h": "f5c5d34e3098"
 },
 "/insight/namyangju-nursing-hospital-caregiver-pilot-criteria/": {
 "d": "2026-12-13",
-"h": "93c52057d2ca"
+"h": "39f99349b20e"
 },
 "/insight/namyangju-silver-town-public-senior-housing/": {
-"d": "2026-12-09",
-"h": "b1142aa3af3d"
+"d": "2026-12-13",
+"h": "2d12f8d83232"
 },
 "/insight/not-graded-check-cognitive-support/": {
-"d": "2026-11-29",
-"h": "87ca1261f7a4"
+"d": "2026-12-13",
+"h": "055268f2b568"
 },
 "/insight/nursing-facility-first-month-documents/": {
-"d": "2026-11-29",
-"h": "e48e17b60ffb"
+"d": "2026-12-13",
+"h": "0b2587ea76de"
 },
 "/insight/nursing-home-acquisition-due-diligence/": {
-"d": "2026-12-06",
-"h": "b471bef5e50d"
+"d": "2026-12-13",
+"h": "b4f4e4533628"
 },
 "/insight/nursing-home-admission-first-two-weeks/": {
-"d": "2026-12-07",
-"h": "2030d68e5b7b"
+"d": "2026-12-13",
+"h": "ec61ad72f9fc"
 },
 "/insight/nursing-home-consulting-what-to-delegate/": {
-"d": "2026-12-04",
-"h": "f7e865127aa0"
+"d": "2026-12-13",
+"h": "d8db4be50658"
 },
 "/insight/nursing-home-establishment-land-ownership/": {
-"d": "2026-12-08",
-"h": "ca0079c75781"
+"d": "2026-12-13",
+"h": "94303abfcd01"
 },
 "/insight/nursing-home-franchise-before-contract/": {
 "d": "2026-12-13",
-"h": "ea223458e7cb"
+"h": "6267ac3268c1"
 },
 "/insight/nursing-home-non-covered-costs-four-items/": {
-"d": "2026-12-05",
-"h": "d88f90585acd"
+"d": "2026-12-13",
+"h": "9b83f7f24972"
 },
 "/insight/nursing-home-recommendation-red-flags/": {
-"d": "2026-12-03",
-"h": "ea96813fbe6f"
+"d": "2026-12-13",
+"h": "7991d27dd10f"
 },
 "/insight/nursing-home-startup-designation-renewal/": {
-"d": "2026-12-02",
-"h": "7107ea953b36"
+"d": "2026-12-13",
+"h": "095dda1125d5"
 },
 "/insight/nursing-hospital-caregiver-cost-insurance/": {
-"d": "2026-11-29",
-"h": "df41b84ce777"
+"d": "2026-12-13",
+"h": "863bb42d7a50"
 },
 "/insight/seoul-good-care-certified-nursing-home/": {
-"d": "2026-11-29",
-"h": "6fb978a673a9"
+"d": "2026-12-13",
+"h": "9cb3e77eb3a9"
 },
 "/insight/short-term-respite-care/": {
-"d": "2026-11-30",
-"h": "093a5cf9942b"
+"d": "2026-12-13",
+"h": "f1e763d1793d"
 },
 "/insight/silver-town-health-decline-stay/": {
-"d": "2026-11-29",
-"h": "7ceb67c318c4"
+"d": "2026-12-13",
+"h": "23bfe1c23d48"
 },
 "/insight/sudong-nursing-home-care-steps-living-alone/": {
-"d": "2026-12-10",
-"h": "c7095a1589b7"
+"d": "2026-12-13",
+"h": "cb38b140d39d"
 },
 "/insight/who-pays-long-term-care/": {
-"d": "2026-11-29",
-"h": "50f5820658fe"
+"d": "2026-12-13",
+"h": "80b21821dedb"
 }
 }
