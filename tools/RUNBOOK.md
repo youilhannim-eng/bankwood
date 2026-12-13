@@ -153,3 +153,7 @@ return r.join('\n')})()
 - 남양주 읍·면·동 키워드(진접·오남·별내·다산·와부·퇴계원·진건·평내·호평·조안 등)는 행정안전부 주민등록 인구통계(k-calc.com/region/Gyeonggi-do/Namyangju-si/…, 2026년 6월 기준)의 인구·고령 비율·세대 숫자를 '확인된 사실'로 써도 됨. 검색 결과에 나온 숫자만 쓰고, 거리·시설 이름·교통은 따로 확인된 것만.
 - 이미 쓴 지역 글: 마석(동선), 화도읍(동네별 인구·공단 비교 순서), 수동(돌봄 4단계), 진접(지역별 고령 비율 표). 같은 내용 반복 대신 각 지역의 숫자로 각도를 바꿀 것.
 - 서울·구리·하남 등 남양주 밖 지역은 여전히 그 지역의 확인된 사실이 있을 때만.
+
+## 작업 폴더가 사라졌을 때 (2026-12-13 추가)
+- 클라우드 작업 환경이 바뀌면 /home/claude/ginkgo 가 없어질 수 있음. /home/claude/bankwood (GitHub 저장소) 에 전부 들어 있으니 `.git` 빼고 복사: `mkdir -p /home/claude/ginkgo && (cd /home/claude/bankwood && tar --exclude=.git -cf - .) | (cd /home/claude/ginkgo && tar xf -)`
+- bankwood 도 없으면 youilhannim-eng/bankwood 를 다시 받아 같은 방법으로 복구. 배포 복사도 rsync 대신 위 tar 방식으로.
