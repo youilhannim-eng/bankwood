@@ -157,3 +157,7 @@ return r.join('\n')})()
 ## 작업 폴더가 사라졌을 때 (2026-12-13 추가)
 - 클라우드 작업 환경이 바뀌면 /home/claude/ginkgo 가 없어질 수 있음. /home/claude/bankwood (GitHub 저장소) 에 전부 들어 있으니 `.git` 빼고 복사: `mkdir -p /home/claude/ginkgo && (cd /home/claude/bankwood && tar --exclude=.git -cf - .) | (cd /home/claude/ginkgo && tar xf -)`
 - bankwood 도 없으면 youilhannim-eng/bankwood 를 다시 받아 같은 방법으로 복구. 배포 복사도 rsync 대신 위 tar 방식으로.
+
+## 막혔을 때 원칙 (2026-12-14 사장님 지시)
+- 막히면 할 수 있는 건 전부 스스로 디버깅해서 해결·진행할 것(예약 작업 실행 포함). 원인 확인 → 직접 고치기 → 다른 길 찾기 → 해결법을 이 문서에 기록.
+- 사장님께는 사장님이 꼭 직접 해야 하는 일(로그인·비밀번호·결제·권한 승인·사진/서류 원본·사업 결정)만 짧게 알릴 것. 없으면 말하지 않음.
