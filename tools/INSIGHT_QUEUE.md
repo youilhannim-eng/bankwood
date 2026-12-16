@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 19 · 완료 64 · 보류 17
+대기 18 · 완료 65 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -14,7 +14,6 @@
 | 중랑구요양원 | 260 | nowon-jungnang |
 | 경기도요양원 | 230 | near-seoul |
 | 서울근교요양원 | 120 | near-seoul |
-| 남양주요양원추천 | 110 | choose |
 | 구리요양원추천 | 80 | choose |
 | 경기요양원 | 30 | near-seoul |
 | 화도요양원 | 20 | namyangju |
@@ -50,7 +49,7 @@
 | 요양원입소조건 | 1,360 | grade3-5-facility-admission-conditions |
 | 치매요양원 | 1,130 | namyangju-dementia-center-support-before-nursing-home |
 | 인지지원등급 | 1,000 | dementia-grade-assessment-prep |
-| 남양주요양원 | 900 | namyangju-nursing-home-local-windows |
+| 남양주요양원 | 900 | namyangju-nursing-home-shortlist-by-public-data |
 | 강동구요양원 | 900 | gangdong-gu-care-programs-nursing-home |
 | 노인요양시설 | 840 | nursing-facility-first-month-documents |
 | 장기요양4등급 | 700 | ltc-grade4-monthly-plan |
@@ -68,7 +67,7 @@
 | 장기요양등급판정 | 260 | ltc-score-how-calculated |
 | 요양시설 | 240 | facility-benefit-hospital-leave-50-percent |
 | 장기요양1등급 | 200 | ltc-grade1-nursing-care-options |
-| 요양원추천 | 200 | nursing-home-recommendation-red-flags |
+| 요양원추천 | 200 | namyangju-nursing-home-shortlist-by-public-data |
 | 장기요양본인부담금 | 190 | ltc-copay-table-by-grade-2026 |
 | 별내요양원 | 180 | byeollae-nursing-home-dong-vs-myeon |
 | 요양원컨설팅 | 170 | nursing-home-consulting-what-to-delegate |
@@ -78,6 +77,7 @@
 | 마석요양원 | 130 | maseok-nursing-home-visit-route |
 | 요양원입소절차 | 110 | nursing-home-admission-first-two-weeks |
 | 덕소요양원 | 110 | deokso-nursing-home-family-caregiver-break |
+| 남양주요양원추천 | 110 | namyangju-nursing-home-shortlist-by-public-data |
 | 남양주실버타운 | 100 | namyangju-silver-town-public-senior-housing |
 | 장기요양시설급여 | 90 | facility-benefit-hospital-leave-50-percent |
 | 요양등급받는방법 | 90 | ltc-grade-how-to-and-if-denied |
