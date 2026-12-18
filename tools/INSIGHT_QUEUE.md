@@ -1,6 +1,6 @@
 # 인사이트 키워드 대기열
 
-대기 16 · 완료 67 · 보류 17
+대기 15 · 완료 68 · 보류 17
 
 ## 대기 (위에서부터 한 편씩)
 
@@ -21,7 +21,6 @@
 | 와부요양원 | 0 | namyangju-areas |
 | 다산신도시요양원 | 0 | namyangju-areas |
 | 남양주신축요양원 | 0 | namyangju |
-| 남양주노인요양원 | 0 | namyangju |
 
 ## 완료
 
@@ -37,7 +36,7 @@
 | 장기요양등급신청 | 9,920 | ltc-grade-apply-by-family |
 | 요양등급신청방법 | 3,760 | ltc-four-kinds-of-application |
 | 요양원비용 | 3,410 | who-pays-long-term-care |
-| 노인요양원 | 2,970 | elderly-nursing-home-legal-name-standards |
+| 노인요양원 | 2,970 | namyangju-nursing-home-vs-group-home |
 | 방문요양 | 2,840 | ltc-grade5-cognitive-home-care-plan |
 | 요양원등급 | 2,220 | long-term-care-facility-rating-check |
 | 요양원요양병원차이 | 1,600 | hospital-to-nursing-home-when-to-move |
@@ -94,6 +93,7 @@
 | 조안요양원 | 0 | joan-nursing-home-small-village-care |
 | 요양원프랜차이즈 | 0 | nursing-home-franchise-before-contract |
 | 신축요양원 | 0 | new-nursing-home-room-standards-checklist |
+| 남양주노인요양원 | 0 | namyangju-nursing-home-vs-group-home |
 
 ## 보류 (다른 지역·과장 표현·금액 확정 전)
 
