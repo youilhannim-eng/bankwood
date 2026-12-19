@@ -54,7 +54,7 @@
 | 장기요양3등급 | 490 | ltc-grade3-limit-vs-grade2 |
 | 시설급여 | 440 | facility-benefit-hospital-leave-50-percent |
 | 치매전문요양원 | 390 | dementia-care-unit-what-to-check |
-| 요양원입소 | 320 | before-admission-family-talk |
+| 요양원입소 | 320 | advance-directive-before-nursing-home |
 | 치매등급신청 | 300 | dementia-grade-application-order-cost |
 | 장기요양2등급 | 280 | ltc-grade2-home-or-facility |
 | 요양원창업 | 280 | nursing-home-startup-designation-renewal |
