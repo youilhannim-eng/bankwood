@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-19",
-"h": "abb7675259a0"
+"h": "c9ea5d94132f"
 },
 "/insight/before-admission-family-talk/": {
 "d": "2026-12-13",
@@ -170,6 +170,10 @@
 "/insight/grade3-5-facility-admission-conditions/": {
 "d": "2026-12-13",
 "h": "392a9ac74b0e"
+},
+"/insight/gyeonggi-nursing-home-search-steps/": {
+"d": "2026-12-19",
+"h": "5b909bb49529"
 },
 "/insight/home-visit-care-what-and-cost/": {
 "d": "2026-12-13",
