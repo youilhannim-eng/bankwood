@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-20",
-"h": "bd0a09cdb7e7"
+"h": "6e92293405c6"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -322,6 +322,10 @@
 "/insight/nursing-home-establishment-land-ownership/": {
 "d": "2026-12-13",
 "h": "94303abfcd01"
+},
+"/insight/nursing-home-flu-covid-vaccine-winter-2026/": {
+"d": "2026-12-20",
+"h": "64f72bb0afd1"
 },
 "/insight/nursing-home-franchise-before-contract/": {
 "d": "2026-12-13",
