@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-22",
-"h": "7e7e2168cb7b"
+"h": "4f9cf786bf52"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -270,6 +270,10 @@
 "/insight/ltc-score-how-calculated/": {
 "d": "2026-12-13",
 "h": "71c044f1752c"
+},
+"/insight/ltc-welfare-equipment-annual-limit-guide/": {
+"d": "2026-12-22",
+"h": "74971cc402b2"
 },
 "/insight/maseok-nursing-home-visit-route/": {
 "d": "2026-12-13",
