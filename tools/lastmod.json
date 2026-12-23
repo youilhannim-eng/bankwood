@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-23",
-"h": "9b9e641fe9f4"
+"h": "aa6eb4c0c6aa"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -150,6 +150,10 @@
 "/insight/deokso-nursing-home-family-caregiver-break/": {
 "d": "2026-12-13",
 "h": "3682e97d313d"
+},
+"/insight/elder-abuse-report-1577-1389-nursing-home-family/": {
+"d": "2026-12-23",
+"h": "bf9189d69110"
 },
 "/insight/elderly-hypothermia-winter-cold-2026/": {
 "d": "2026-12-21",
