@@ -92,8 +92,8 @@
 "h": "dc4e7f4793f9"
 },
 "/insight/": {
-"d": "2026-12-24",
-"h": "fe8bc68b2967"
+"d": "2026-12-25",
+"h": "fa33ae550556"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -382,6 +382,10 @@
 "/insight/onam-nursing-home-long-distance-family/": {
 "d": "2026-12-14",
 "h": "1a16fe096a1b"
+},
+"/insight/pressure-ulcer-prevention-bedridden-parent/": {
+"d": "2026-12-25",
+"h": "3326b2d78eeb"
 },
 "/insight/seoul-good-care-certified-nursing-home/": {
 "d": "2026-12-13",
