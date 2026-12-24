@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-24",
-"h": "bf1bbf0237db"
+"h": "fe8bc68b2967"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -146,6 +146,10 @@
 "/insight/dementia-unit-requirements/": {
 "d": "2026-12-13",
 "h": "e5bea063451b"
+},
+"/insight/dementia-wandering-missing-prevention-family/": {
+"d": "2026-12-24",
+"h": "1c4e32e0d19a"
 },
 "/insight/deokso-nursing-home-family-caregiver-break/": {
 "d": "2026-12-13",
