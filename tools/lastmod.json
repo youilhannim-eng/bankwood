@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-25",
-"h": "fa33ae550556"
+"h": "cd693efab438"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -214,6 +214,10 @@
 "/insight/hwado-eup-nursing-home-by-neighborhood/": {
 "d": "2026-12-13",
 "h": "6fc5d99fd612"
+},
+"/insight/integrated-community-care-2026-before-nursing-home/": {
+"d": "2026-12-25",
+"h": "40d5104c95fd"
 },
 "/insight/jingeon-nursing-home-emergency-safety-service/": {
 "d": "2026-12-16",
