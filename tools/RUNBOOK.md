@@ -88,7 +88,7 @@ cd /home/claude/bankwood && git add -A && git commit -m "…" && git push origin
 
 셸에서는 사이트에 접속이 안 된다.
 
-**[2026-12-26 대표님 지시] 이 대화는 메인 컴퓨터(DESKTOP-G970Q23)에 연결돼 있다. 메인 컴퓨터의 화면·크롬·앱 안 브라우저·카톡·텔레그램은 쓰지 않는다.** 그래서 기본은 아래 클라우드 방법이고, 1~3번(앱 안 브라우저)은 이 대화가 메인이 아닌 컴퓨터로 옮겨졌을 때만 쓴다(get_device_info 의 deviceName 으로 확인).
+**[2026-12-26 대표님 지시] 이 대화는 미니1(DESKTOP-BJV3OHS)에서만 돌린다. 메인 컴퓨터(DESKTOP-G970Q23)의 화면·크롬·앱 안 브라우저·카톡·텔레그램은 절대 쓰지 않는다.** 그래서 기본은 아래 클라우드 방법이고, 1~3번(앱 안 브라우저)은 이 대화가 메인이 아닌 컴퓨터로 옮겨졌을 때만 쓴다(get_device_info 의 deviceName 으로 확인).
 
 - 클라우드 방법: OpenSEO `submit_indexnow_urls`(projectId `92e4a657-f9d3-4076-baea-533576222af0`, 키 파일 `b30e7885a7c348c497c237762ba30239.txt` 는 사이트 루트에 있음)로 새 글·/insight/·sitemap.xml 을 보낸다. "submitted"가 나오면 키 파일을 검색엔진이 읽었다는 뜻이라 최신 배포가 살아 있다는 확인도 된다. 배포 뒤 60초 기다린 다음 보낸다. "No key file"이 나오면 60초 더 기다려 한 번 더.
 
