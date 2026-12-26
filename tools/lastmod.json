@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-26",
-"h": "26ada8b8dba8"
+"h": "6ccb0b34a85a"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -122,6 +122,10 @@
 "/insight/day-care-center-daily-routine-cost/": {
 "d": "2026-12-13",
 "h": "cf982bd776ab"
+},
+"/insight/delirium-vs-dementia-hospitalized-parent/": {
+"d": "2026-12-26",
+"h": "cdf1da4c3c1b"
 },
 "/insight/dementia-care-unit-what-to-check/": {
 "d": "2026-12-13",
