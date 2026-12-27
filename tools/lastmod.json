@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-27",
-"h": "7a490e6e1f70"
+"h": "f0f18462e5fa"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -162,6 +162,10 @@
 "/insight/elder-abuse-report-1577-1389-nursing-home-family/": {
 "d": "2026-12-23",
 "h": "bf9189d69110"
+},
+"/insight/elderly-constipation-causes-family-care/": {
+"d": "2026-12-27",
+"h": "549240d5f1f2"
 },
 "/insight/elderly-hypothermia-winter-cold-2026/": {
 "d": "2026-12-21",
