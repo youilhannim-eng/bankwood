@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-28",
-"h": "0a7e713edac6"
+"h": "150d161c8410"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -166,6 +166,10 @@
 "/insight/elderly-constipation-causes-family-care/": {
 "d": "2026-12-27",
 "h": "549240d5f1f2"
+},
+"/insight/elderly-denture-oral-care-family/": {
+"d": "2026-12-28",
+"h": "40fef6151112"
 },
 "/insight/elderly-hearing-loss-hearing-aid-family/": {
 "d": "2026-12-28",
