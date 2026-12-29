@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-29",
-"h": "1075e721f2f0"
+"h": "e38447cb764c"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -414,6 +414,10 @@
 "/insight/onam-nursing-home-long-distance-family/": {
 "d": "2026-12-14",
 "h": "1a16fe096a1b"
+},
+"/insight/pneumococcal-shingles-vaccine-parents-2026/": {
+"d": "2026-12-29",
+"h": "dae11f22aca1"
 },
 "/insight/pressure-ulcer-prevention-bedridden-parent/": {
 "d": "2026-12-25",
