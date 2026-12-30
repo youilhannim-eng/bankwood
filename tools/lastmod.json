@@ -92,8 +92,8 @@
 "h": "dc4e7f4793f9"
 },
 "/insight/": {
-"d": "2026-12-30",
-"h": "d272bf14509f"
+"d": "2026-12-31",
+"h": "d5b4f04820f9"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -190,6 +190,10 @@
 "/insight/elderly-nursing-home-legal-name-standards/": {
 "d": "2026-12-13",
 "h": "e00f327ba24a"
+},
+"/insight/elderly-poor-appetite-nutrition-family/": {
+"d": "2026-12-31",
+"h": "f1f5c8e50576"
 },
 "/insight/elderly-swallowing-difficulty-aspiration-pneumonia/": {
 "d": "2026-12-26",
