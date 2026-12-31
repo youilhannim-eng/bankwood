@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2026-12-31",
-"h": "d5b4f04820f9"
+"h": "56b0bf490bcb"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -170,6 +170,10 @@
 "/insight/elderly-denture-oral-care-family/": {
 "d": "2026-12-28",
 "h": "40fef6151112"
+},
+"/insight/elderly-depression-signs-family-support/": {
+"d": "2026-12-31",
+"h": "758bc53faf23"
 },
 "/insight/elderly-dizziness-orthostatic-fall-prevention/": {
 "d": "2026-12-30",
