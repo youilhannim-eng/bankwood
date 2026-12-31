@@ -33,7 +33,7 @@
 | 장기요양보험 | 10,540 | long-term-care-2027-changes |
 | 장기요양등급신청 | 9,920 | ltc-grade-apply-by-family |
 | 요양등급신청방법 | 3,760 | ltc-four-kinds-of-application |
-| 요양원비용 | 3,410 | who-pays-long-term-care |
+| 요양원비용 | 3,410 | nursing-home-cost-2027-copay-by-grade |
 | 노인요양원 | 2,970 | namyangju-nursing-home-vs-group-home |
 | 방문요양 | 2,840 | ltc-grade5-cognitive-home-care-plan |
 | 요양원등급 | 2,220 | long-term-care-facility-rating-check |

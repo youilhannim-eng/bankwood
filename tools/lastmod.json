@@ -1,15 +1,15 @@
 {
 "/": {
-"d": "2026-12-13",
-"h": "bb3f137355bc"
+"d": "2027-01-01",
+"h": "f770f2b3cd10"
 },
 "/build/": {
 "d": "2026-12-13",
 "h": "5e2c4ef8afdd"
 },
 "/guide/": {
-"d": "2026-12-13",
-"h": "3ba2a733289f"
+"d": "2027-01-01",
+"h": "b03247ad92c0"
 },
 "/guide/admission/": {
 "d": "2026-12-13",
@@ -28,8 +28,8 @@
 "h": "44413101425b"
 },
 "/guide/cost/": {
-"d": "2026-12-13",
-"h": "2903c883b547"
+"d": "2027-01-01",
+"h": "26a146299ab3"
 },
 "/guide/dementia/": {
 "d": "2026-12-14",
@@ -56,8 +56,8 @@
 "h": "ff865d0c7f55"
 },
 "/guide/ltc-insurance/": {
-"d": "2026-12-21",
-"h": "bce9c56f66e0"
+"d": "2027-01-01",
+"h": "7aeccd9006e0"
 },
 "/guide/namyangju-areas/": {
 "d": "2026-12-13",
@@ -92,8 +92,8 @@
 "h": "dc4e7f4793f9"
 },
 "/insight/": {
-"d": "2026-12-31",
-"h": "56b0bf490bcb"
+"d": "2027-01-01",
+"h": "138366a63a8d"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -390,6 +390,10 @@
 "/insight/nursing-home-contract-termination-discharge-standard-terms/": {
 "d": "2026-12-24",
 "h": "594fa7ed9c93"
+},
+"/insight/nursing-home-cost-2027-copay-by-grade/": {
+"d": "2027-01-01",
+"h": "e4a471a926d7"
 },
 "/insight/nursing-home-cost-year-end-tax-medical-deduction/": {
 "d": "2026-12-21",
