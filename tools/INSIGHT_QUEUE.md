@@ -35,7 +35,7 @@
 | 요양등급신청방법 | 3,760 | ltc-four-kinds-of-application |
 | 요양원비용 | 3,410 | nursing-home-cost-2027-copay-by-grade |
 | 노인요양원 | 2,970 | namyangju-nursing-home-vs-group-home |
-| 방문요양 | 2,840 | ltc-grade5-cognitive-home-care-plan |
+| 방문요양 | 2,840 | home-care-monthly-limit-2027-by-grade |
 | 요양원등급 | 2,220 | long-term-care-facility-rating-check |
 | 요양원요양병원차이 | 1,600 | hospital-to-nursing-home-when-to-move |
 | 주야간보호센터 | 1,560 | day-care-center-daily-routine-cost |

@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2027-01-01",
-"h": "138366a63a8d"
+"h": "99e1f1dd9831"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -238,6 +238,10 @@
 "/insight/gyeonggi-nursing-home-search-steps/": {
 "d": "2026-12-19",
 "h": "5b909bb49529"
+},
+"/insight/home-care-monthly-limit-2027-by-grade/": {
+"d": "2027-01-01",
+"h": "e7060798f659"
 },
 "/insight/home-visit-care-what-and-cost/": {
 "d": "2026-12-13",
