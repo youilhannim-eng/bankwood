@@ -24,8 +24,8 @@
 "h": "8fa337193698"
 },
 "/guide/cognitive-support-grade/": {
-"d": "2026-12-13",
-"h": "44413101425b"
+"d": "2027-01-02",
+"h": "0b2682e06a7c"
 },
 "/guide/cost/": {
 "d": "2027-01-01",
@@ -44,8 +44,8 @@
 "h": "e6e2d30f0bf3"
 },
 "/guide/grade-compare/": {
-"d": "2026-12-13",
-"h": "1e2f4b442e85"
+"d": "2027-01-02",
+"h": "ca6c00b2f5ec"
 },
 "/guide/grade/": {
 "d": "2026-12-13",
@@ -92,8 +92,8 @@
 "h": "dc4e7f4793f9"
 },
 "/insight/": {
-"d": "2027-01-01",
-"h": "99e1f1dd9831"
+"d": "2027-01-02",
+"h": "6be9374e8745"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -178,6 +178,10 @@
 "/insight/elderly-dizziness-orthostatic-fall-prevention/": {
 "d": "2026-12-30",
 "h": "ce6a0711f410"
+},
+"/insight/elderly-dry-skin-itching-winter-care/": {
+"d": "2027-01-02",
+"h": "ad184cf32b5a"
 },
 "/insight/elderly-hearing-loss-hearing-aid-family/": {
 "d": "2026-12-28",
