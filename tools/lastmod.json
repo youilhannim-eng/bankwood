@@ -93,7 +93,7 @@
 },
 "/insight/": {
 "d": "2027-01-02",
-"h": "6be9374e8745"
+"h": "f059eb5200d1"
 },
 "/insight/advance-directive-before-nursing-home/": {
 "d": "2026-12-20",
@@ -438,6 +438,10 @@
 "/insight/onam-nursing-home-long-distance-family/": {
 "d": "2026-12-14",
 "h": "1a16fe096a1b"
+},
+"/insight/osteoporosis-hip-fracture-elderly-parents/": {
+"d": "2027-01-02",
+"h": "e72a784fb15f"
 },
 "/insight/pneumococcal-shingles-vaccine-parents-2026/": {
 "d": "2026-12-29",
